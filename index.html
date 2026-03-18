@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade API</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=filter%5Falt,filter%5Falt%5Foff,search&display=block" rel="stylesheet">
+    <style>
+        .fecharMenu{
+            transform: translateY(-100px);
+            background-color: transparent;
+            z-index: 3;
+        }
+        .abrirMenu{
+            background-color: aqua;
+        }
+        .visibilityFalse{
+            visibility: hidden;
+        }
+        .blueButtonVariant{
+            border-color: aqua;
+            background-color: rgb(204, 246, 246);
+        }
+        .redButtonVariant{
+            border-color: rgb(255, 41, 26);
+            background-color: rgb(249, 217, 215);
+        }
+      
+    </style>
+    <style>
+       .material-symbols-outlined {
+            font-variation-settings:
+                'opsz' 24,
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0
+        }  
+    </style>
+</head>
+<body id="body">
+    <div class="metalBackground"></div>
+    <header>
+        <h1>RAWG API</h1>
+    </header>
+    <div id="filterContainer" class="fecharMenu">
+        <div id="divContentFiltro" class="contentFiltro visibilityFalse">
+            <input type="text" name="valorFiltro" id="valorFiltro">
+            <div class="tipoFiltro" id="tipoFiltro" onclick="filtrar()">
+                <span class="material-symbols-outlined">search</span>
+            </div>
+        </div>
+        <div class="divToggleFiltroContainer">
+            <button id="BtnToggleFiltroContainer" class="blueButtonVariant">
+                <span class="material-symbols-outlined">filter_alt</span>
+            </button>
+
+        </div>
+    </div>
+    <main id="main">
+    <!--
+     <div class="modalJogo" id="modalJogo">
+        <div class="cardModal" id="cardModal">
+            <div class="topInfo">
+                <p class="nomeJogo">dasdasdasd adsdadsa dasdasds</p>
+                <p class="lancJogo">18/09/2000</p>
+            </div>
+            <div class="mainInfo">
+                <div class="mainInfoContent">
+                    <div class="mainInfoContentGrid">
+                        <p>Gênero:</p>
+                        <p>Ação</p>
+                        <p>92</p>
+                        <p>65</p>
+                        <p style="grid-column-start: 1;grid-column-end: 3;">Tags</p>
+                        <p>acaoasdasdasdasdasdasdsdas</p>
+                        <p>acao</p>
+                        <p>acao</p>
+                        <p>acao</p>
+
+                    </div>
+                </div>
+                <div class="mainPrints">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </div>
+     </div>
+    -->
+
+    <!--
+
+     <div class="divPrateleira">
+            <div class="suportes">
+                <div class="suporte leftSuporte"></div>
+                <div class="suporte rightSuporte"></div>
+                <div class="containerJogo">
+                    <div class="divPlataformas">
+                        <img src="./ASSETS/xbox.jpg" alt="" class="imgPlataforma">
+                        <img src="./ASSETS/steam.jpg" alt="" class="imgPlataforma">
+                        <img src="./ASSETS/play.jpg" alt="" class="imgPlataforma">
+                        <img src="./ASSETS/nintendo.jpg" alt="" class="imgPlataforma">
+
+                    </div>
+                    <img src="./ASSETS/madeira.jpg" alt="" class="imgJogo">
+                    <div class="anuncioJogo">
+                        <div class="anuncio-info-col">
+                            <p class="title-nome">abe</p>
+                            <p>abe</p>
+                        </div>
+                        <div class="anuncio-info-row">
+                            <p>abee</p>
+                            <p>abe</p>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+            <div class="baseMadeira">
+
+            </div>
+        </div>
+    -->
+    </main>
+    <button class="btnAdd" onclick="aumentarCards()">
+        +
+    </button>
+    <footer>
+
+    </footer>
+    <script src="JS/scriptAPI.js"></script>
+    <script>
+        
+        
+    </script>
+</body>
+</html>
